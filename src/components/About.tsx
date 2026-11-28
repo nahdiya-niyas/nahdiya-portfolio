@@ -80,7 +80,7 @@ export default function About() {
                 <MapPin size={16} className="text-cyan-400 shrink-0" />
                 <div>
                   <div className="text-slate-200 font-medium">Sri Lanka</div>
-                  <div className="text-slate-500 text-xs">Open to remote internships</div>
+                  <div className="text-slate-500 text-xs">Open to on-site, remote & hybrid</div>
                 </div>
               </div>
               <div className="border-t border-slate-700/50" />

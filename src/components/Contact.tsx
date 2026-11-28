@@ -153,7 +153,7 @@ export default function Contact() {
                 <div>
                   <p className="text-xs text-slate-500 font-mono uppercase tracking-widest mb-0.5">Location</p>
                   <p className="text-sm text-slate-200">{profile.location}</p>
-                  <p className="text-xs text-slate-500 mt-0.5">Open to remote & hybrid opportunities</p>
+                  <p className="text-xs text-slate-500 mt-0.5">Open to on-site, remote & hybrid</p>
                 </div>
               </div>
             </div>

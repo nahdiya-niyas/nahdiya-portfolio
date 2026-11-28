@@ -159,7 +159,7 @@ export default function Hero() {
               <span>{profile.location}</span>
               <span className="mx-1 text-slate-700">·</span>
               <span className="w-1.5 h-1.5 bg-green-400 rounded-full" />
-              <span className="text-green-400 text-xs">Open to remote</span>
+              <span className="text-green-400 text-xs">Open to on-site, remote & hybrid</span>
             </motion.div>
 
             {/* Tagline */}
