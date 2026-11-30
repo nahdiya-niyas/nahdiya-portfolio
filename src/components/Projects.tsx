@@ -134,7 +134,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 
         {/* Footer links */}
         <div className="flex items-center justify-between pt-3 border-t border-slate-700/50">
-          <div className="flex gap-3">
+          <div className="flex items-center gap-3">
             {project.githubUrl && (
               <a
                 href={project.githubUrl}
@@ -151,10 +151,10 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-slate-500 hover:text-slate-300 transition-colors"
-                aria-label="Live Demo"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-cyan-500/10 border border-cyan-500/30 rounded-lg text-xs font-semibold text-cyan-400 hover:bg-cyan-500/20 hover:text-cyan-300 transition-all"
               >
-                <ExternalLink size={16} />
+                <ExternalLink size={12} />
+                Live Demo
               </a>
             )}
           </div>
